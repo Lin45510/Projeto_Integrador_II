@@ -5,7 +5,9 @@ Esse repositório é dedicado a Armazenar as atividades realizadas durante a dic
 ---
 
 # Registro de Aulas
+
 Nesse tópico será realizado uma descrição das atividades realizadas.
+
 **23/08/2025**
 - Instalação, configuração e explicação do ambiente de programação RStudio
 
