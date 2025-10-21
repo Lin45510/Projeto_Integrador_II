@@ -50,3 +50,6 @@ Nesse tópico será realizado uma descrição das atividades realizadas.
 - [graficos.R](/Scripts/graficos.R) O objetivo desse documento é estudar o uso da biblioteca ggplot2  para criar graficos a partir de dataframes.
 
 - [ex_graficos.R](/Exercicios/ex_graficos.R) Esse documento representa um exercicio pratico à respeito do uso das bilbiotecas dplyr e ggplot para manipular dados dataframes e gerar graficos.
+
+**18/10/2025**
+- [Aula 008 construção de gráfico guiada.R](/Exercicios/Aula%20008%20construção%20de%20gráfico%20guiada.R) Esse documento se refere a um exercicio proposto pelo professor da diciplina. O objetivo é propor a criação orientada de diferentes tipos de graficos com a linguagem R.
